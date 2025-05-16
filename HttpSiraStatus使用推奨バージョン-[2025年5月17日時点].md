@@ -19,6 +19,9 @@
 * BeatSaber 1.39.0-1.39.1  
     HttpSiraStatus-13.0.0-bs1.39.0  
     https://github.com/denpadokei/HttpSiraStatus/releases/tag/13.0.0
+* BeatSaber 1.40.0-  
+    HttpSiraStatus-14.0.0-bs1.40.0  
+    https://github.com/denpadokei/HttpSiraStatus/releases/tag/14.0.0
 
 ※この説明はHttpSiraStatusのみ見た場合で、MultiPlayer+などの大会で必要な他のmodの対応バージョンは考慮していません。
   記載全てが大会で対応しているかは別途確認が必要となります。
