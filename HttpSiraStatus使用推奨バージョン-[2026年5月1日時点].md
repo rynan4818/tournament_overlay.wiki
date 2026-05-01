@@ -19,10 +19,10 @@
 * BeatSaber 1.39.0-1.39.1  
     HttpSiraStatus-13.0.0-bs1.39.0  
     https://github.com/denpadokei/HttpSiraStatus/releases/tag/13.0.0
-* BeatSaber 1.40.0-1.40.8
+* BeatSaber 1.40.0-1.40.8  
     HttpSiraStatus-14.0.0-bs1.40.0  
     https://github.com/denpadokei/HttpSiraStatus/releases/tag/14.0.0
-* BeatSaber 1.41.1-1.42.3
+* BeatSaber 1.41.1-1.42.3  
     HttpSiraStatus-15.0.0-bs1.41.1  
     https://github.com/denpadokei/HttpSiraStatus/releases/tag/15.0.0
 
